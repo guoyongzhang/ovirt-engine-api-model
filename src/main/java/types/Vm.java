@@ -307,6 +307,15 @@ public interface Vm extends VmBase {
     @Link GraphicsConsole[] graphicsConsoles();
 
     /**
+     * List of VM devices configured for this virtual machine.
+     *
+     * @author Guoyong Zhang <guoyong.zhang@oracle.com>
+     * @date 25 Aug 2025
+     * @status added
+     */
+    @Link VmDevice[] vmDevices();
+
+    /**
      * References devices associated to this virtual machine.
      *
      * @author Marek Libra <mlibra@redhat.com>
